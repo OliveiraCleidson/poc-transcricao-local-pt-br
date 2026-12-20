@@ -1,0 +1,90 @@
+{
+  "parakeet-tdt-0.6b-v3": {
+    "repo": "neoemu/parakeet-tdt-0.6b-v3-ptBR-coreml",
+    "rev": "07ef622b02ca4882b18a8f48541f30fdf2fdd440",
+    "files": {
+      "Decoder.mlmodelc/analytics/coremldata.bin": "51fc9518ddf208f34ea28ddae6ca2261a2d15b47f24283c17cc63c1a7e3c38fe",
+      "Decoder.mlmodelc/coremldata.bin": "86366d8febfb8c710efa6ee639b4e8a2daf85ab18bce513769850a79edeca3bc",
+      "Decoder.mlmodelc/metadata.json": "eed38eadcafd8405331f87c18600f7048229066b",
+      "Decoder.mlmodelc/model.mil": "824ada76fe98b229d2604d5fa54e97ff9c62f2ca",
+      "Decoder.mlmodelc/weights/weight.bin": "47a197763a1f8bb951e048ef08a3e019636c0ec3f32e0c17b6deef86c95c934e",
+      "Encoder.mlmodelc/analytics/coremldata.bin": "8740701f7970ccb760e10916b5c0946720d8698255258d8bcbb0e12670f1a0e9",
+      "Encoder.mlmodelc/coremldata.bin": "8c5f4b7ef1ec4ef99101ea910c8358aeda79c13875a2420c9741f6a8f381eb5e",
+      "Encoder.mlmodelc/metadata.json": "14cab36e7d7f900600b7e1022f538645d0c37f1a",
+      "Encoder.mlmodelc/model.mil": "7af0e105f6608cac99fac722ec0e9b44a6be42d7",
+      "Encoder.mlmodelc/weights/weight.bin": "11c4a7edd43524a26cc11170c0983b53397fa10d70ec6ff73b202a57d8968c0f",
+      "JointDecisionv3.mlmodelc/analytics/coremldata.bin": "126b61609e5910da871a87cc536f30d9118c146a835bcd7b6d1dc9adab80fdf5",
+      "JointDecisionv3.mlmodelc/coremldata.bin": "28c95d18f5c880d3bcb598c9e71a361d4561e7e2762c3442a73ef0b673c10d83",
+      "JointDecisionv3.mlmodelc/metadata.json": "e16f72b0fe4ff10d316b79442a5eda6af40bd730",
+      "JointDecisionv3.mlmodelc/model.mil": "0a80fde4b1ec61093a03fc0fc3431172db34a4d2",
+      "JointDecisionv3.mlmodelc/weights/weight.bin": "064a23ae317f16afbb9f8e4c94ddcbc80a222190641e631bf64d0f98ae00edcd",
+      "Preprocessor.mlmodelc/analytics/coremldata.bin": "c3527323b477f06e724d5a1e4c093862199b862f97939c878f9c39f0f09fd751",
+      "Preprocessor.mlmodelc/coremldata.bin": "f78269c763854e1a98a9d9e20bd28c6b2de1affe29306ad93fe44478abacf8b3",
+      "Preprocessor.mlmodelc/metadata.json": "6cec31c9a7572674d35820770e02119d6820e202",
+      "Preprocessor.mlmodelc/model.mil": "04378225bd13ae9d989a6829a29e2b7d9956e294",
+      "Preprocessor.mlmodelc/weights/weight.bin": "d374edc6e5cdb6e0429cfee7cc43b3a899150c3c3ebc24edcfb460046a3a9bf1",
+      "README.md": "35d19dfbdbab10b0d83cde6e338d50a5306f9468",
+      "config.json": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "parakeet_vocab.json": "9334d0c6a73be2c28749b177056f7e86bbe9107d"
+    }
+  },
+  "tagarela": {
+    "repo": "alefiury/parakeet-tdt-tagarela-v2-onnx",
+    "rev": "2d1480965d6aad9047be5b2baf97dcb486f33e2e",
+    "files": {
+      "README.md": "0fed02d4f7658c48fca7769e6094a798ff4e5671",
+      "config.json": "d6e61a3e42d0bdac237757bbfdaf6756bb1cde3b",
+      "decoder_joint-model.int8.onnx": "e482533d2cf4529358b370fd3ea91b5da180d7a17c036aee57132af3e88c8811",
+      "encoder-model.int8.onnx": "f60d2ae818e51b39ad3b8a06fe0bc045874b84a91f2b721adb3e8a1f1aad187d",
+      "nemo128.onnx": "a9fde1486ebfcc08f328d75ad4610c67835fea58c73ba57e3209a6f6cf019e9f",
+      "vocab.txt": "f0742785f6073e80b911964c455b05f3609bf23b"
+    }
+  },
+  "silero": {
+    "repo": "istupakov/silero-vad-onnx",
+    "rev": "4eb445749f1adca3812a6a971e870c7d344d733d",
+    "files": {
+      "LICENSE.txt": "0bf5e90cac691b999d4a35044f97167d7bbbf0b9",
+      "README.md": "0242288fb5b23bf798d7b7f6f7018e940f11d304",
+      "config.json": "b7ef67b9ec211c85993c5f6649bdeeac4b445d1e",
+      "silero_vad.onnx": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+    }
+  },
+  "speaker-diarization-coreml": {
+    "repo": "FluidInference/speaker-diarization-coreml",
+    "rev": "7eab74f3463c736418d0eb10296261ae581146c9",
+    "files": {
+      "Embedding.mlmodelc/analytics/coremldata.bin": "8d6706436639b53830b4dbe8aaf9c9a843f7f582d63e16f3cb8bb7c6ccd58682",
+      "Embedding.mlmodelc/coremldata.bin": "4a705bac27d151d9642f37609296042a15602a42253039e0921dc9e75da7e004",
+      "Embedding.mlmodelc/metadata.json": "71c70e8c4972bbba271728ee32d9629a31498976",
+      "Embedding.mlmodelc/model.mil": "39c8175875111f64245779cecad5185968a6db34",
+      "Embedding.mlmodelc/weights/weight.bin": "99356b2985b8d43880a657024d941d450b38820451ccff903f76ed4e52d1868b",
+      "FBank.mlmodelc/analytics/coremldata.bin": "0e8bd3a8b82ac123580989f490e4d9245127c535857630b543311268accc3f0a",
+      "FBank.mlmodelc/coremldata.bin": "57ac436bb0671cbb5527a339134d695f752eb77f7a18966b93c6835335595759",
+      "FBank.mlmodelc/metadata.json": "b48f04253ef4cd5f92ef76453c57d82ccee3ba31",
+      "FBank.mlmodelc/model.mil": "0e01e8a188d4fe7ee97866948c2ee159fe505248",
+      "FBank.mlmodelc/weights/weight.bin": "9e83fdd3ea78064b078069e4d9141603c61c47a27fd19e7e3142ff7476f8db36",
+      "LICENSE": "176bb6930255c9859428728b4b5bdeb2ee40ae21",
+      "NOTICE.md": "1b6d5baabf814d90eec34902dee3ab512e522f6f",
+      "PLDA.mlmodelc/analytics/coremldata.bin": "8e862420707c6fc86c5720adcbc811286235970cf5e0c5afdb7e10e03c937026",
+      "PLDA.mlmodelc/coremldata.bin": "3d5ddb4cf367ad23fb512587f751cddbe4cbf867f53c5395435e6719a6acfd20",
+      "PLDA.mlmodelc/metadata.json": "95525101912247ed571492623e022a222b18dee0",
+      "PLDA.mlmodelc/model.mil": "15b2ecdd01c1e8b74a590b4e4195e7ea727f92c2",
+      "PLDA.mlmodelc/weights/weight.bin": "566c14f27af4ef1a4bdfb8ea875adeedd7026a85e1026659f48a3d305d51de0c",
+      "PldaRho.mlmodelc/analytics/coremldata.bin": "8940ea6044dbcbefa22da8cc41e0b485e1fb5ed89aecaf37c6e0c483a97ddcd7",
+      "PldaRho.mlmodelc/coremldata.bin": "4d9741477f721c79b09fcdfe455110c4b7d4272e2de3496bf1729d966d3ee418",
+      "PldaRho.mlmodelc/metadata.json": "b964649416a95f0d8b3f7155a9a1ef46b79543aa",
+      "PldaRho.mlmodelc/model.mil": "30c6a1b1bfb5a5a2a9498d52c9529c15ba9e3917",
+      "PldaRho.mlmodelc/weights/weight.bin": "80f7d229202636d372428c90596f11a91545f07da77259f07153aaf225914a36",
+      "README.md": "b0dca6ad68be50573ec71da2ee8e83da9e255b97",
+      "Segmentation.mlmodelc/analytics/coremldata.bin": "64265f8e7ad41a5f68d630c15288c2499cca5892ad49e20096819cdeac004cdb",
+      "Segmentation.mlmodelc/coremldata.bin": "ea51481b8bd3e496ad3cf16f066ddaa37f20e8772eaac76b3393c28de20e06bc",
+      "Segmentation.mlmodelc/metadata.json": "604d6f1f829f47120b5d291825e28a7ee01b5d18",
+      "Segmentation.mlmodelc/model.mil": "60b457187b267fd64cd00410f4165d218c4fe7d7",
+      "Segmentation.mlmodelc/weights/weight.bin": "c3189a64946c75bc24fcb98afe89ad78c52bdbadfdf65e857fb1b81e2cc9fbb2",
+      "config.json": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+      "plda-parameters.json": "104dc2572aec3eb7d606a619fa738cdc43824cff",
+      "xvector-transform.json": "dc56c6540cd21c9a080c2908fdf0fe2530413415"
+    }
+  }
+}

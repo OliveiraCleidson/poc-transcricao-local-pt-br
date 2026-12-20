@@ -1,0 +1,24 @@
+# Só o código do benchmark, os testes e a documentação entram no Git.
+# Mantenha os dados, modelos, logs e resultados dentro de .local/.
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/README.es.md
+!/requirements.txt
+!/models.lock.json
+!/scripts/
+/scripts/*
+!/scripts/*.py
+!/tests/
+/tests/*
+!/tests/test_*.py
+!/swift/
+/swift/*
+!/swift/Package.swift
+!/swift/Package.resolved
+!/swift/Sources/
+/swift/Sources/*
+!/swift/Sources/Audio/
+/swift/Sources/Audio/*
+!/swift/Sources/Audio/*.swift
